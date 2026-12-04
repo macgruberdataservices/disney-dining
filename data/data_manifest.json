@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T08:00:21Z",
-  "restaurant_data": "restaurant_data.e2cd586293.json",
-  "menu_data": "menu_data.6eb7545241.json",
-  "hours_data": "hours_data.7bbb8fde00.json",
-  "hand_coded_data": "hand_coded_data.c8720b5955.json",
-  "hand_coded_menu_data": "hand_coded_menu_data.4f16c78308.json"
+  "generated": "2026-12-04T07:59:33Z",
+  "restaurant_data": "restaurant_data.60c12672d0.json",
+  "menu_data": "menu_data.a096dbf1be.json",
+  "hours_data": "hours_data.fca311cd74.json",
+  "hand_coded_data": "hand_coded_data.2e12830ea6.json",
+  "hand_coded_menu_data": "hand_coded_menu_data.9e6d5b02be.json"
 }
